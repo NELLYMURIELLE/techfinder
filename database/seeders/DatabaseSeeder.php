@@ -17,7 +17,7 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         // User::factory(10)->create();
-        
+
 
         // $this->call([
         //     CompetenceSeeder::class
@@ -26,13 +26,13 @@ class DatabaseSeeder extends Seeder
             UtilisateurSeeder::class
         ]);
 
-        // $this->call([
-        //     CompetenceSeeder::class
-        // ]);
+         $this->call([
+             CompetenceSeeder::class
+         ]);
 
-        // $this->call([
-        //     InterventionSeeder::class
-        // ]);
+         $this->call([
+             InterventionSeeder::class
+         ]);
 
         // $this->call([
         //     User_CompetenceSeeder::class
